@@ -10,7 +10,7 @@ const axios = require('axios');
 const config = require('./config');
 
 const app = express();
-const port = config.port;
+const PORT = process.env.PORT || 3030;
 
 // Servidor HTTP para WebSocket
 const server = http.createServer(app);
